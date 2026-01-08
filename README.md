@@ -49,7 +49,8 @@ Este projeto foi desenvolvido como parte da disciplina de HACA47. O objetivo é 
 
 Preparamos um vídeo explicando detalhadamente a arquitetura do projeto, os desafios encontrados e uma demonstração prática.
 
-[**Assista ao vídeo no Drive**]([COLOQUE_O_LINK_DO_YOUTUBE_AQUI](https://drive.google.com/file/d/1aBtDec0Jf5Eme-6qhM7rzz5fxbyT1fG2/view?usp=drive_link))
+[**Assista ao vídeo no Drive**](https://drive.google.com/file/d/1aBtDec0Jf5Eme-6qhM7rzz5fxbyT1fG2/view?usp=drive_link)
+
 ---
 
 ## 👥 Autores
